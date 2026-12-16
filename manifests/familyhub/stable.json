@@ -1,15 +1,15 @@
 {
     "schemaVersion":  1,
     "package":  "com.projectfivelabs.familyhub",
-    "versionName":  "1.7.7",
-    "versionCode":  19,
+    "versionName":  "1.7.8",
+    "versionCode":  20,
     "minimumVersionCode":  19,
-    "publishedAt":  "2026-12-16T00:51:38Z",
-    "sourceCommit":  "3ec0ac55f935bc7e407f450d0e33f0715bd3ca79",
+    "publishedAt":  "2026-12-16T00:52:32Z",
+    "sourceCommit":  "c2ab3d8792f522a3e5a43f4551d7e7ff87218e39",
     "apk":  {
-                "url":  "https://github.com/Project-Five-Labs/p5l-familyhub-releases/releases/download/familyhub%2Fv1.7.7/FamilyHub-v1.7.7.apk",
-                "size":  90656,
-                "sha256":  "ab67760e06be63224df5cbe7af7e57bd09d5c88e98248d6f9f256f2388441fd4"
+                "url":  "https://github.com/Project-Five-Labs/p5l-familyhub-releases/releases/download/familyhub%2Fv1.7.8/FamilyHub-v1.7.8.apk",
+                "size":  90654,
+                "sha256":  "e53f58b85c8a77a4f5d4594b7e83d995f4d5f8c93a6cbb46947093c7fa1a0877"
             },
     "signingKeyId":  "p5l-familyhub-001"
 }
